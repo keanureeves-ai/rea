@@ -307,7 +307,7 @@ function capabilityStrip() {
     h("li", { class: "on" }, `REA ${session.reaVersion}`),
     h("li", { class: session.websiteAnalysis ? "on" : "off" }, session.websiteAnalysis ? "Website analysis" : "No website analysis"),
     h("li", { class: session.aiEnabled ? "on" : "off" }, session.aiEnabled ? "AI investigations" : "AI not set up"),
-    h("li", { class: session.nativeDecompiler ? "on" : "off" }, session.nativeDecompiler ? "Ghidra decompiler" : "Disassembly via objdump"),
+    h("li", { class: "on" }, session.nativeDecompiler ? "Ghidra decompiler" : "Disassembly via objdump (no Ghidra)"),
     h("li", { class: session.storage === "postgres" ? "on" : "off" }, session.storage === "postgres" ? "History saved in Postgres" : "Local history"),
   );
 }
