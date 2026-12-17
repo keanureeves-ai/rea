@@ -1,0 +1,16 @@
+{
+  "name": "rea-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Browser front end for the REA reverse-engineering engine",
+  "type": "module",
+  "main": "server.mjs",
+  "engines": { "node": ">=24" },
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.22.0",
+    "busboy": "^1.6.0",
+    "pg": "^8.13.0",
+    "rea-agents": "7.2.0"
+  }
+}
